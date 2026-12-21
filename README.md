@@ -2,7 +2,6 @@
 
 A stopwatch and countdown timer implemented using Verilog-HDL on the BASYS 3 FPGA board. ⏱
 
-### Features
 - Stopwatch with 1/100-second precision
 - 4-digit 7-segment display
 - Countdown timer with minute adjustment
