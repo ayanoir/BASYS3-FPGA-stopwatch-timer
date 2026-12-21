@@ -1,5 +1,4 @@
-# FPGA-stopwatch-timer
-## BASYS 3 Stopwatch & Timer ⏱✨
+# BASYS3-FPGA-stopwatch-timer
 
 A stopwatch and countdown timer implemented using Verilog-HDL on the BASYS 3 FPGA board. ⏱
 
