@@ -1,1 +1,1 @@
-# fpga-stopwatch-timer
+# FPGA-stopwatch-timer
