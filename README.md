@@ -14,3 +14,5 @@ A stopwatch and countdown timer implemented using Verilog-HDL on the BASYS 3 FPG
 ### Development Environment
 - Vivado
 - Verilog-HDL
+
+Thank you (*‘∀‘)ノ
